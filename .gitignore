@@ -1,0 +1,7 @@
+cwt_venv/
+kronos_lib/.git/
+.env
+__pycache__/
+*.pyc
+predictions_log.csv
+backtest_results.csv
